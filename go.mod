@@ -1,16 +1,13 @@
 module github.com/NVIDIA/gpu-monitoring-tools
 
-go 1.14
+go 1.24.0
 
 require (
+	github.com/NVIDIA/gpu-monitoring-tools/bindings/go/dcgm v0.0.0-20211102125545-5a2c58442e48
 	github.com/gorilla/mux v1.7.4
-	github.com/sirupsen/logrus v1.4.2
-	github.com/stretchr/testify v1.5.1
-	github.com/urfave/cli/v2 v2.2.0
-	golang.org/x/sys v0.0.0-20200413165638-669c56c373c4 // indirect
-	google.golang.org/grpc v1.28.1
-	k8s.io/kubernetes v1.18.2
 )
+
+require github.com/Masterminds/semver v1.5.0 // indirect
 
 replace (
 	k8s.io/api => k8s.io/api v0.18.2
